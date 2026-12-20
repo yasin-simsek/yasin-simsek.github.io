@@ -14,17 +14,30 @@
 //   color: $linkColor; // Duke navy color in HEX
 // }
 
-@import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Mono:wght@400;500;700&display=swap');
 
 $backgroundColor: #FFFFFF;
 $bodyColor: #000000;
-$bodyFont: "Fira Mono", Menlo, Consolas, monospace;
+$bodyFont: "Inter", sans-serif;
+$monoFont: "Fira Mono", monospace;
 $linkColor: #012169;
 
 body {
   background: $backgroundColor;
   color: $bodyColor;
   font-family: $bodyFont;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+nav {
+  font-family: $monoFont;
+  font-size: 14px;
 }
 
 body a {
