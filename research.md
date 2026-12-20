@@ -47,8 +47,8 @@ title: "Research"
 }
 
 .section-divider {
-    width: 50%;
-    margin: 1.5rem auto;
+    width: 33%;
+    margin: 1.5rem 0;
 }
 
 </style>
