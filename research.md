@@ -46,6 +46,11 @@ title: "Research"
     top: -0.1em;             /* Fine-tune vertical position to center */
 }
 
+.section-divider {
+    width: 50%;
+    margin: 1.5rem auto;
+}
+
 </style>
 
 #### <span style="color: #012169;">Works in Progress </span>
@@ -55,6 +60,9 @@ title: "Research"
 <br>
 *Draft is coming soon!*
 <br>
+
+<hr class="section-divider">
+
 
 #### <span style="color: #012169;">Working Papers</span>
 
