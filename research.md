@@ -55,7 +55,7 @@ title: "Research"
 
 #### <span style="color: #012169;">Works in Progress </span>
 
-**From Noisy Estimates to Robust Portfolios: A High-Frequency Approach**
+**From Noisy Estimates to Reliable Portfolios: A High-Frequency Approach**
 (with <a href="https://www.linkedin.com/in/onur-d-4b733332b/" class="no-underline">Onur Demiray</a>) 
 <br>
 *Draft is coming soon!*
